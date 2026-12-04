@@ -27,9 +27,9 @@ beforeEach(() => {
 });
 
 test.each([
-    ["https://bsbsb.top", "primary"],
-    ["http://103.236.70.57:9876", "mirror"],
+    ["https://bilibili-sponsorblock-server.workers.dev", "primary"],
     ["https://bsbsb.cc/", "alias"],
+    ["https://bsbsb.top", "mirror"],
     ["https://user.example", "custom"],
     ["https://bsbsb.cc.example", "custom"],
 ])("classifies %s as %s", (address, kind) => {
@@ -55,7 +55,7 @@ test.each(["https://www.bsbsb.xyz", "https://bsbsb.xyz", "https://www.bsbsb.cc"]
     "migrates legacy alias spelling %s to the canonical address", (address) => {
         const migrated = migrateServerPreferences("https://www.bsbsb.top", [address], true);
         expect(resolveServers(builtinServers, migrated)).toEqual({
-            primary: "https://bsbsb.top", mirrors: ["https://bsbsb.cc"],
+            primary: "https://bilibili-sponsorblock-server.workers.dev", mirrors: ["https://bsbsb.cc"],
         });
     }
 );

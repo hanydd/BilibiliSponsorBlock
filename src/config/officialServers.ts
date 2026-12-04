@@ -92,7 +92,7 @@ const LEGACY_SERVERS_0160 = [
 /** Old storage has no provenance. Recognize historical nodes, preserve other addresses. */
 export function migrateServerPreferences(primary: string, mirrors: string[], configured: boolean): ServerPreferences {
     primary = normalizeServerAddress(primary);
-    const officialPrimary = ["https://www.bsbsb.top", "https://bsbsb.top"].includes(primary);
+    const officialPrimary = ["https://www.bsbsb.top", "https://bsbsb.top", "https://bilibili-sponsorblock-server.workers.dev"].includes(primary);
     const known = new Map<string, { id: string; address: string }>();
     for (const node of LEGACY_SERVERS_0160) {
         for (const address of node.spellings) known.set(address, node);

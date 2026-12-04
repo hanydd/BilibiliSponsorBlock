@@ -5,7 +5,7 @@
         "nodes": [
             {
                 "id": "official-primary",
-                "address": "https://bsbsb.top",
+                "address": "https://bilibili-sponsorblock-server.workers.dev",
                 "kind": "primary"
             },
             {
@@ -15,7 +15,7 @@
             },
             {
                 "id": "official-mirror",
-                "address": "http://103.236.70.57:9876",
+                "address": "https://bsbsb.top",
                 "kind": "mirror"
             }
         ]

@@ -1,7 +1,7 @@
 {
-    "serverAddress": "https://bsbsb.top",
-    "mirrorServerAddresses": ["https://bsbsb.cc", "http://103.236.70.57:9876"],
-    "testingServerAddress": "http://127.0.0.1:9876",
+    "serverAddress": "https://bilibili-sponsorblock-server.workers.dev",
+    "mirrorServerAddresses": ["https://bsbsb.top", "https://bsbsb.cc"],
+    "testingServerAddress": "http://127.0.0.1:8787",
     "serverAddressComment": "This specifies the default SponsorBlock server to connect to",
     "categoryList": ["sponsor", "selfpromo", "exclusive_access", "interaction", "poi_highlight", "intro", "outro", "preview", "padding", "filler", "jumpscare", "music_offtopic"],
     "categorySupport": {
